@@ -41,6 +41,11 @@ public class CountryService {
         return countryRepository.findAll();
     }
 
+    public List<CountryEntity> readCountryFetch() {
+        return countryRepository.findAllFetch();
+    }
+
+
     public CityEntity readCity(String cityName) {
         return cityRepository.findByCity(cityName).orElseThrow();
     }
